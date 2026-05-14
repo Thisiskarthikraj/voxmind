@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+.env/
+
+# FastAPI
+*.log
+
+# Output Audio Files
+outputs/
+*.wav
+*.mp3
+
+# Uploaded Files
+uploads/
+
+# IDE
+.idea/
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables
+.env
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+
+# Model Cache
+.cache/
+huggingface/
+
+# Large AI Models
+*.onnx
+*.bin
+*.safetensors
+*.gguf
+
+# Temporary Files
+tmp/
+temp/
+
+# Runtime Files
+*.pid
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# SQLite
+*.sqlite3
+
+# Logs
+logs/
